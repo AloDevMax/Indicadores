@@ -14,6 +14,7 @@
     "db:seed": "node --env-file=.env server/db/seed.mjs",
     "db:check": "node --env-file=.env scripts/dbCheck.mjs",
     "db:seed:badges": "node --env-file=.env scripts/seedBadges.mjs",
+    "db:import:users": "node --env-file=.env scripts/importUsers.mjs",
     "build": "prisma generate && vite build && tsc -p tsconfig.json",
     "start": "node dist/server/start.mjs",
     "lint": "eslint .",
